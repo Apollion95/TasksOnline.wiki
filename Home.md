@@ -1,5 +1,5 @@
 Welcome to the TasksOnline wiki!<br>
-Purpose of this project was to create a simple web-based tool to organize daily tasks. Key factor here was to remain simple and usefull. This tool requires REST server, you can find working server here [REST API SERVER](https://github.com/Apollion95/RESTAPI). <br>
+Purpose of this project was to create a simple web-based tool to organize daily tasks. Key factor here was to remain simple and usefull. This tool requires REST server, you can find very simple but working server here [REST API SERVER](https://github.com/Apollion95/RESTAPI). <br>
 How to use it?<br>
 Go to Daily Notes from navigation bar.<br>
 Nexly if you want to create a new task, simpy provide task title and description. If task is active select from switch button "Active" and click submit.<br>
