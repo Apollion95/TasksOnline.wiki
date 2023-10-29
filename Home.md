@@ -1,4 +1,4 @@
-Welcome to the TasksOnline wiki!
+Welcome to the TasksOnline wiki!<br>
 Purpose of this project was to create a simple web-based tool to organize daily tasks. Key factor here was to remain simple and usefull. This tool requires REST server, you can find working server here [REST API SERVER](https://github.com/Apollion95/RESTAPI). <br>
 How to use it?<br>
 Go to Daily Notes from navigation bar.<br>
@@ -12,6 +12,8 @@ Screenshot 2: Creation of new task. <br>
 Screenshot 3: New task has been generated, also I have enabled filter to show only active tasks. <br>
 Screenshot 4: After clicking Edit, a new button showed up called "Update". At this point we decided to complete our task by setting it to inactive.<br>
 Screenshot 5: Our task was set to inactive, filter hide it. <br>
+
+This project was done in ReactJS.
 
 ![TaskOnline1](https://github.com/Apollion95/TasksOnline/assets/54260979/2a5c3826-a64a-4163-b600-aced28d7ad06)
 ![TaskOnline2](https://github.com/Apollion95/TasksOnline/assets/54260979/2dcefa22-15c4-4a5b-b4a7-121f53a57690)
